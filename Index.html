@@ -1,0 +1,176 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>کارت تبریک شب یلدا ❤️</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Tahoma, sans-serif;
+  background: linear-gradient(135deg, #180b27, #650e31, #160b26);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  overflow-x: hidden;
+  padding: 20px;
+}
+
+.card {
+  width: 100%;
+  max-width: 430px;
+  padding: 35px 22px;
+  border: 2px solid #e8b44e;
+  border-radius: 28px;
+  background: rgba(255,255,255,0.08);
+  box-shadow: 0 0 35px rgba(255,60,90,0.3);
+  backdrop-filter: blur(10px);
+  animation: appear 1.5s ease;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fruits {
+  font-size: 55px;
+  margin-bottom: 15px;
+}
+
+h1 {
+  color: #ffd477;
+  font-size: 32px;
+  text-shadow: 0 0 15px #ff5b67;
+}
+
+h2 {
+  color: #ffb5c5;
+  font-size: 20px;
+}
+
+p {
+  line-height: 2.2;
+  font-size: 16px;
+}
+
+button {
+  background: linear-gradient(45deg, #e52d50, #ff6b52);
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 14px 25px;
+  font-size: 16px;
+  font-family: inherit;
+  cursor: pointer;
+  margin-top: 15px;
+  box-shadow: 0 5px 15px #0005;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+#message {
+  display: none;
+  color: #ffe3a3;
+  margin-top: 20px;
+  animation: appear 1s ease;
+}
+
+.footer {
+  margin-top: 25px;
+  color: #ffbdc9;
+  font-size: 13px;
+}
+
+.heart {
+  position: fixed;
+  top: -30px;
+  animation: fall linear infinite;
+  pointer-events: none;
+  z-index: -1;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(360deg);
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+  <div class="fruits">🍉 ❤️ 🍎</div>
+
+  <h1>شب یلدا مبارک!</h1>
+
+  <h2>بلندترین شب سال، پر از عشق و لبخند</h2>
+
+  <p>
+    امشب شب عشق و مهربانی است...<br>
+    آرزو می‌کنم دلت همیشه مثل انار،
+    پر از شادی و امید باشد.
+    <br>
+    و زندگی‌ات به شیرینی هندوانه،
+    زیبا و پر از اتفاق‌های قشنگ باشد. ❤️
+  </p>
+
+  <button onclick="showMessage()">
+    یک آرزوی یلدایی دارم ✨
+  </button>
+
+  <div id="message">
+    🌹 امیدوارم تمام شب‌های زندگی‌ات<br>
+    روشن‌تر از ستاره‌ها و گرم‌تر از عشق باشند.
+    <br><br>
+    یلدایت مبارک عزیز دلم! ❤️
+  </div>
+
+  <div class="footer">
+    ✨ با عشق، برای تو ✨
+    <br>
+    🍉 Yalda Night 🍉
+  </div>
+
+</div>
+
+<script>
+function showMessage() {
+  document.getElementById("message").style.display = "block";
+}
+
+const emojis = ["❤️", "✨", "🍉", "🌹"];
+
+for (let i = 0; i < 20; i++) {
+  let heart = document.createElement("div");
+  heart.className = "heart";
+  heart.innerHTML = emojis[Math.floor(Math.random() * emojis.length)];
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.animationDuration = (5 + Math.random() * 8) + "s";
+  heart.style.animationDelay = Math.random() * 5 + "s";
+  heart.style.fontSize = (15 + Math.random() * 20) + "px";
+  document.body.appendChild(heart);
+}
+</script>
+
+</body>
+</html>
